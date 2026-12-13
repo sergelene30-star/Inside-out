@@ -1,0 +1,141 @@
+
+<html>
+<head>
+<title>Inside Out</title>
+
+<style>
+.sec1 {
+    display: grid;
+    grid-template-areas:
+    "menu header header header"
+    "sidebar hero hero hero"
+    "sidebar card1 card2 card3"
+    "footer footer footer footer";
+
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 100px 250px 220px 50px;
+    gap: 10px;
+    background-color: pink;
+    padding: 5px;
+}
+
+.sec1 div.menu {
+    grid-area: menu;
+    background-color: #16b8a5;
+}
+
+.sec1 div.header {
+    grid-area: header;
+    background-color: #f43f60;
+}
+
+.sec1 div.sidebar {
+    grid-area: sidebar;
+    background-color: #159fdf;
+}
+
+.sec1 div.hero {
+    grid-area: hero;
+    background-color: #10b981;
+}
+
+.sec1 div.card1 {
+    grid-area: card1;
+}
+
+.sec1 div.card2 {
+    grid-area: card2;
+}
+
+.sec1 div.card3 {
+    grid-area: card3;
+}
+
+.sec1 div.footer {
+    grid-area: footer;
+    background-color: #8755e9;
+}
+
+.sec1 div {
+    background-color: white;
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.sec1 div.menu a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin: 5px;
+}
+
+.sec1 div.card1 {
+    background-color: #ffcf40;
+}
+
+.sec1 div.card2 {
+    background-color: #ffcf40;
+}
+
+.sec1 div.card3 {
+    background-color: #ffcf40;
+}
+</style>
+</head>
+
+<body>
+
+<div class="sec1">
+
+    <div class="menu">
+        <h2>MENU</h2>
+        <a href="index.html">Home</a>
+        <a href="emotions.html">Emotions</a>
+        <a href="movies.html">Movies</a>
+        <a href="gallery.html">Gallery</a>
+    </div>
+
+    <div class="header">
+        <h1>INSIDE OUT</h1>
+        <p>Welcome to the World of Emotions!</p>
+    </div>
+
+    <div class="sidebar">
+        <h2>About Inside Out</h2>
+        <p>Inside Out is a Pixar animated movie.</p>
+        <p>It tells the story of a girl named Riley.</p>
+    </div>
+
+    <div class="hero">
+        <h1>WELCOME TO INSIDE OUT!</h1>
+        <p>Explore the colorful world inside Riley's mind.</p>
+        <p>Meet different emotions and learn about feelings.</p>
+    </div>
+
+    <div class="card1">
+        <h2>JOY 💛</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQQkTcjZ6cLExx-5oSFAPeSPkQbStPl-sC4z9d0vnoWQ&s=10" width="120">
+        <p>Joy represents happiness.</p>
+    </div>
+
+    <div class="card2">
+        <h2>SADNESS 💙</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSinkHD0D6bygrnwrfjIhj9_5CzYkEaEAEssb7aXKZPYg&s=10" width="120">
+        <p>Sadness represents sadness.</p>
+    </div>
+
+    <div class="card3">
+        <h2>ANGER ❤️</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8Mjto93k8kwctRZc9Cl1Aa-tWpZUKLBSFouyzaxaVYg&s=10" width="120">
+        <p>Anger represents frustration.</p>
+    </div>
+
+    <div class="footer">
+        <p>Inside Out Website 2026</p>
+    </div>
+
+</div>
+
+</body>
+</html>

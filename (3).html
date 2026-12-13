@@ -1,0 +1,100 @@
+
+<html>
+<head>
+<title>Inside Out - Movies</title>
+
+<style>
+.sec1 {
+    display: grid;
+    grid-template-areas:
+    "menu header header header"
+    "sidebar hero hero hero"
+    "sidebar card1 card2 card3"
+    "footer footer footer footer";
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 100px 250px 220px 50px;
+    gap: 10px;
+    background-color: pink;
+    padding: 5px;
+}
+.sec1 div.menu { grid-area: menu; background-color: #16b8a5; }
+.sec1 div.header { grid-area: header; background-color: #f43f60; }
+.sec1 div.sidebar { grid-area: sidebar; background-color: #159fdf; }
+.sec1 div.hero { grid-area: hero; background-color: #10b981; }
+.sec1 div.card1 { grid-area: card1; background-color: #ffcf40; }
+.sec1 div.card2 { grid-area: card2; background-color: #ffcf40; }
+.sec1 div.card3 { grid-area: card3; background-color: #ffcf40; }
+.sec1 div.footer { grid-area: footer; background-color: #8755e9; }
+
+.sec1 div {
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+}
+.sec1 div.menu a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin: 5px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="sec1">
+
+    <div class="menu">
+        <h2>MENU</h2>
+        <a href="index.html">Home</a>
+        <a href="emotions.html">Emotions</a>
+        <a href="movies.html">Movies</a>
+        <a href="gallery.html">Gallery</a>
+    </div>
+
+    <div class="header">
+        <h1>INSIDE OUT MOVIES</h1>
+        <p>Two amazing movies!</p>
+    </div>
+
+    <div class="sidebar">
+        <h2>Movie Facts</h2>
+        <p>Inside Out 1</p>
+        <p>2015</p>
+        <p>Inside Out 2</p>
+        <p>2024</p>
+        <p>Pixar Studios</p>
+    </div>
+
+    <div class="hero">
+        <h1>INSIDE OUT 1 AND 2</h1>
+        <p>The first movie tells Riley's story when she moves to a new city.</p>
+        <p>The second movie shows Riley as a teenager with new emotions.</p>
+    </div>
+
+    <div class="card1">
+        <h2>INSIDE OUT 1</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY3vV5nI5k31xd8iTGHH8QwsyBuIBfEXvEBFCrylUe6A&s=10" width="120">
+        <p>Released in 2015.</p>
+    </div>
+
+    <div class="card2">
+        <h2>INSIDE OUT 2</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0QnfjnB5q0N9yBUQq_-5LzGEi916eXQe-1mfrmnorWg&s=10" width="120">
+        <p>Released in 2024.</p>
+    </div>
+
+    <div class="card3">
+        <h2>NEW EMOTIONS</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_1g6eRudH8QFUPc__msujohb1C4JZ-HB9ac4zLxCgmA&s=10" width="120">
+        <p>Anxiety, Envy, Ennui and Embarrassment.</p>
+    </div>
+
+    <div class="footer">
+        <p>Inside Out - Movies Page</p>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,99 @@
+
+<html>
+<head>
+<title>Inside Out - Gallery</title>
+
+<style>
+.sec1 {
+    display: grid;
+    grid-template-areas:
+    "menu header header header"
+    "sidebar hero hero hero"
+    "sidebar card1 card2 card3"
+    "footer footer footer footer";
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 100px 250px 220px 50px;
+    gap: 10px;
+    background-color: pink;
+    padding: 5px;
+}
+.sec1 div.menu { grid-area: menu; background-color: #16b8a5; }
+.sec1 div.header { grid-area: header; background-color: #f43f60; }
+.sec1 div.sidebar { grid-area: sidebar; background-color: #159fdf; }
+.sec1 div.hero { grid-area: hero; background-color: #10b981; }
+.sec1 div.card1 { grid-area: card1; background-color: #ffcf40; }
+.sec1 div.card2 { grid-area: card2; background-color: #ffcf40; }
+.sec1 div.card3 { grid-area: card3; background-color: #ffcf40; }
+.sec1 div.footer { grid-area: footer; background-color: #8755e9; }
+
+.sec1 div {
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+}
+.sec1 div.menu a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin: 5px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="sec1">
+
+    <div class="menu">
+        <h2>MENU</h2>
+        <a href="index.html">Home</a>
+        <a href="emotions.html">Emotions</a>
+        <a href="movies.html">Movies</a>
+        <a href="gallery.html">Gallery</a>
+    </div>
+
+    <div class="header">
+        <h1>PHOTO GALLERY</h1>
+        <p>Inside Out Characters and Pictures</p>
+    </div>
+
+    <div class="sidebar">
+        <h2>Gallery</h2>
+        <p>Inside Out 1</p>
+        <p>Inside Out 2</p>
+        <p>Characters</p>
+        <p>Favorite Moments</p>
+    </div>
+
+    <div class="hero">
+        <h1>THE COLORFUL WORLD</h1>
+        <p>Explore the amazing world inside Riley's mind.</p>
+        <p>Every character has a different color and personality.</p>
+    </div>
+
+    <div class="card1">
+        <h2>DISGUST 💛</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE1u9i_APSnRBeL0tRXkSctxN5XsqrW8QCrkjNjfl-hQGyop6x2fRf5R4&s=10" width="120">
+        <p>My favorite character.</p>
+    </div>
+
+    <div class="card2">
+        <h2>SADNESS 💙</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnDj4EzhWXbim7TerMQvohX4SUupghqKxSmwzknPe3nw&s=10" width="120">
+        <p>A kind and caring character.</p>
+    </div>
+
+    <div class="card3">
+        <h2>ANXIETY 🧡</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1eL0C-KXA4mqdj4sCa7K1yd13q2NiTiNyDoxwph6Dig&s=10" width="120">
+        <p>A new character in Inside Out 2.</p>
+    </div>
+
+    <div class="footer">
+        <p>Inside Out - Gallery Page</p>
+    </div>
+
+</div>
+
+</body>
+</html>

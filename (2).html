@@ -1,0 +1,100 @@
+
+<html>
+<head>
+<title>Inside Out - Emotions</title>
+
+<style>
+.sec1 {
+    display: grid;
+    grid-template-areas:
+    "menu header header header"
+    "sidebar hero hero hero"
+    "sidebar card1 card2 card3"
+    "footer footer footer footer";
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 100px 250px 220px 50px;
+    gap: 10px;
+    background-color: pink;
+    padding: 5px;
+}
+.sec1 div.menu { grid-area: menu; background-color: #16b8a5; }
+.sec1 div.header { grid-area: header; background-color: #f43f60; }
+.sec1 div.sidebar { grid-area: sidebar; background-color: #159fdf; }
+.sec1 div.hero { grid-area: hero; background-color: #10b981; }
+.sec1 div.card1 { grid-area: card1; background-color: #ffcf40; }
+.sec1 div.card2 { grid-area: card2; background-color: #ffcf40; }
+.sec1 div.card3 { grid-area: card3; background-color: #ffcf40; }
+.sec1 div.footer { grid-area: footer; background-color: #8755e9; }
+
+.sec1 div {
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+}
+.sec1 div.menu a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin: 5px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="sec1">
+
+    <div class="menu">
+        <h2>MENU</h2>
+        <a href="index.html">Home</a>
+        <a href="emotions.html">Emotions</a>
+        <a href="movies.html">Movies</a>
+        <a href="gallery.html">Gallery</a>
+    </div>
+
+    <div class="header">
+        <h1>THE EMOTIONS</h1>
+        <p>Meet the characters!</p>
+    </div>
+
+    <div class="sidebar">
+        <h2>Emotions</h2>
+        <p>Joy - Happiness</p>
+        <p>Sadness - Sadness</p>
+        <p>Anger - Anger</p>
+        <p>Fear - Fear</p>
+        <p>Disgust - Disgust</p>
+    </div>
+
+    <div class="hero">
+        <h1>EVERY EMOTION IS IMPORTANT</h1>
+        <p>Riley has many emotions that help her understand life.</p>
+        <p>Each emotion has a different personality and purpose.</p>
+    </div>
+
+    <div class="card1">
+        <h2>JOY 💛</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm5TVRbhwGezv7lsntoVDujJgtu44wh9w6YJ1lTLXfzQ&s=10" width="120">
+        <p>Joy is cheerful and positive.</p>
+    </div>
+
+    <div class="card2">
+        <h2>SADNESS 💙</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-dzkkSW3JFPOg1wxzJN_aHj_69QmNzS6AdAtUeaJwNg&s=10" width="120">
+        <p>Sadness helps Riley understand her feelings.</p>
+    </div>
+
+    <div class="card3">
+        <h2>ANGER ❤️</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjx3wixsHqmYMbdCSaGgMmIus0QkSkIo0Su0ch5DfhWQ&s=10" width="120">
+        <p>Anger appears when something feels unfair.</p>
+    </div>
+
+    <div class="footer">
+        <p>Inside Out - Emotions Page</p>
+    </div>
+
+</div>
+
+</body>
+</html>
